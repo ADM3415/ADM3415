@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Adam El Mannani — Data Science and AI Engineering Student at UM6P" width="100%" />
+  <img src="banner.svg" alt="Adam El Mannani — Data Science and AI Engineering Student at UM6P" width="100%" />
 </p>
 
 <p align="center">
@@ -13,33 +13,33 @@ I am an engineering student at Mohammed VI Polytechnic University (UM6P), intere
 
 My current focus includes Java application architecture, database integration, automated testing, full-stack development and algorithmic problem-solving.
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="divider.svg" alt="" width="100%" />
 
 ## 02 — Technical stack
 
 **Programming languages**
 
-![Java, Python, C, C++, JavaScript, TypeScript, SQL, Bash, PowerShell](assets/stack-1.svg)
+![Java, Python, C, C++, JavaScript, TypeScript, SQL, Bash, PowerShell](stack-1.svg)
 
 **Software engineering**
 
-![OOP, SOLID, UML, Layered Architecture, JUnit, Maven, JDBC](assets/stack-2.svg)
+![OOP, SOLID, UML, Layered Architecture, JUnit, Maven, JDBC](stack-2.svg)
 
 **Web & databases**
 
-![React, Node.js, HTML5, CSS3, MySQL, Supabase](assets/stack-3.svg)
+![React, Node.js, HTML5, CSS3, MySQL, Supabase](stack-3.svg)
 
 **Data & interactive technologies**
 
-![NumPy, Pandas, Matplotlib, Jupyter, Unity](assets/stack-4.svg)
+![NumPy, Pandas, Matplotlib, Jupyter, Unity](stack-4.svg)
 
 **Development tools**
 
-![Git, GitHub, Figma](assets/stack-5.svg)
+![Git, GitHub, Figma](stack-5.svg)
 
 **Computer science foundations:** Data structures, dynamic programming, greedy algorithms, graph theory, automata theory and complexity analysis.
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="divider.svg" alt="" width="100%" />
 
 ## 03 — Selected projects
 
@@ -54,7 +54,7 @@ My current focus includes Java application architecture, database integration, a
 - **Educational technology:** interactive music-learning tools.
 - **Automation:** desktop productivity dashboards and scripting experiments.
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="divider.svg" alt="" width="100%" />
 
 ## 04 — Beyond technology
 
