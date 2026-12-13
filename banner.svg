@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Adam El Mannani</title><desc id="desc">Data Science and AI Engineering Student at UM6P</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090909"/><stop offset="1" stop-color="#201c18"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72532c"/><stop offset=".48" stop-color="#f1d9a8"/><stop offset="1" stop-color="#a78348"/></linearGradient></defs>
+<rect width="1200" height="320" rx="12" fill="url(#bg)"/>
+<path d="M0 0H390Q120 42 0 202Z" fill="url(#gold)" opacity=".65"/><path d="M0 0H290Q100 48 0 153Z" fill="#171411"/><path d="M1200 320H755Q1050 278 1200 98Z" fill="url(#gold)" opacity=".8"/><path d="M1200 320H892Q1100 268 1200 170Z" fill="#171411"/>
+<g fill="none" stroke="url(#gold)" stroke-width="1.5"><path d="M0 225Q145 40 445 0"/><path d="M700 320Q1040 285 1200 72"/><path d="M1040 0Q1080 110 1200 118"/><path d="M1080 0Q1110 70 1200 85"/></g>
+<text x="600" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="56" fill="#efd6a5">Adam El Mannani</text>
+<text x="600" y="154" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" letter-spacing="2" fill="#f0ece4">DATA SCIENCE &amp; AI ENGINEERING STUDENT</text>
+<path d="M420 180H780" stroke="url(#gold)" stroke-width="1.5"/>
+<text x="600" y="211" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" letter-spacing="3" fill="#d2b682">UM6P · COLLEGE OF COMPUTING</text>
+<text x="600" y="259" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" letter-spacing="4" fill="#d2b682">ENGINEERING · TECHNOLOGY · CREATIVITY</text>
+</svg>

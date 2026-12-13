@@ -1,89 +1,64 @@
-# Adam El Mannani
+<p align="center">
+  <img src="assets/banner.svg" alt="Adam El Mannani — Data Science and AI Engineering Student at UM6P" width="100%" />
+</p>
 
-**Data Science & Artificial Intelligence Engineering Student**  
-Mohammed VI Polytechnic University | College of Computing
+<p align="center">
+  <a href="https://www.linkedin.com/in/adam-elmannani/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ADM3415?tab=repositories"><b>Repositories</b></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-C5A572?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-elmannani/)
+## 01 — About me
 
----
+I am an engineering student at Mohammed VI Polytechnic University (UM6P), interested in software engineering, data science and interactive technologies. I enjoy turning complex problems into structured, maintainable applications through thoughtful design and practical experimentation.
 
-## About Me
+My current focus includes Java application architecture, database integration, automated testing, full-stack development and algorithmic problem-solving.
 
-I am an engineering student at Mohammed VI Polytechnic University
-(UM6P), with a multidisciplinary interest in software engineering,
-data science, application development, and interactive technologies.
+<img src="assets/divider.svg" alt="" width="100%" />
 
-I enjoy designing structured, maintainable software solutions,
-exploring complex computational problems, and combining engineering
-with creativity.
+## 02 — Technical stack
 
-- Software engineering and application architecture
-- Full-stack and database-driven application development
-- Algorithm design and computational problem-solving
-- Game development and interactive systems
-- Data science and artificial intelligence
+**Programming languages**
 
----
+![Java, Python, C, C++, JavaScript, TypeScript, SQL, Bash, PowerShell](assets/stack-1.svg)
 
-## Technical Expertise
+**Software engineering**
 
-### Programming Languages
+![OOP, SOLID, UML, Layered Architecture, JUnit, Maven, JDBC](assets/stack-2.svg)
 
-Java · Python · C · C++ · C# · JavaScript · TypeScript · SQL
+**Web & databases**
 
-### Software Engineering
+![React, Node.js, HTML5, CSS3, MySQL, Supabase](assets/stack-3.svg)
 
-Object-Oriented Programming · SOLID Principles · UML  
-Layered Architecture · JUnit · Maven · JDBC
+**Data & interactive technologies**
 
-### Web Development & Databases
+![NumPy, Pandas, Matplotlib, Jupyter, Unity](assets/stack-4.svg)
 
-React · Node.js · HTML5 · CSS3 · MySQL · Supabase
+**Development tools**
 
-### Data Science & Computer Science
+![Git, GitHub, Figma](assets/stack-5.svg)
 
-NumPy · Pandas · Matplotlib · Jupyter Notebook  
-Dynamic Programming · Greedy Algorithms · Graph Theory  
-Automata Theory · Complexity Analysis
+**Computer science foundations:** Data structures, dynamic programming, greedy algorithms, graph theory, automata theory and complexity analysis.
 
-### Game Development
+<img src="assets/divider.svg" alt="" width="100%" />
 
-Unity · Interactive Systems · Game Prototyping
+## 03 — Selected projects
 
-### Tools & Automation
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [Equipment Lending Management System](https://github.com/ADM3415/equipment-lending) | University equipment management, layered architecture and database persistence | Java · JDBC · SQL |
+| [BudgetBuddy](https://github.com/ADM3415/budgetbuddy) | Personal finance management application | Java · Maven |
 
-Git · GitHub · PowerShell · Bash · Figma
+### Other areas of development
 
----
+- **Unity:** game prototypes and interactive surveillance systems.
+- **Educational technology:** interactive music-learning tools.
+- **Automation:** desktop productivity dashboards and scripting experiments.
 
-## Selected Projects
+<img src="assets/divider.svg" alt="" width="100%" />
 
-| Project | Description | Technologies |
-|---|---|---|
-| [Equipment Lending Management System](https://github.com/ADM3415/equipment-lending) | University equipment management system with layered architecture and database integration. | Java, JDBC, SQL |
-| [BudgetBuddy](https://github.com/ADM3415/budgetbuddy) | Personal finance management application. | Java, Maven |
+## 04 — Beyond technology
 
-## Other Areas of Development
+I am also a violinist with experience in musical coordination, mentoring and educational initiatives. Music complements my engineering interests through creativity, precision and collaboration.
 
-- Unity-based interactive systems
-- Educational technology and interactive learning platforms
-- Productivity dashboards and automation
-- Algorithmic problem-solving
-
----
-
-## Beyond Technology
-
-Outside computer science, I am a violinist with experience in
-musical coordination, mentoring, and educational initiatives.
-
-I value creativity, discipline, collaboration, and continuous
-learning, both in engineering and music.
-
----
-
-## Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/adam-elmannani/)
-
-**Engineering. Technology. Creativity.**
+<p align="center"><a href="https://www.linkedin.com/in/adam-elmannani/">Connect with me on LinkedIn</a></p>
+<p align="center"><i>Engineering. Technology. Creativity.</i></p>
